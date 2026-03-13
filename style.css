@@ -1,0 +1,37 @@
+#operation_area{
+    display:flex;
+}
+
+.sub_area{
+    min-height: 500px;
+    width: 500px;
+    border: 1px solid black;
+    margin: 10px;
+}
+
+#random_area{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items:center;
+}
+
+#random_area > .word_card{
+    width: 150px;
+    height: 150px;
+    font-size:48px;
+}
+
+.word_card{
+    width: 120px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 5px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding: 5px;
+    margin: 5px;
+}
